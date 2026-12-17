@@ -1,0 +1,78 @@
+
+
+@font-face {
+  font-family: 'lalezar';
+  src: url(../assets/Digi\ Lalezar\ Plus.otf);
+}
+
+
+
+h1 {
+  font-family: 'lalezar';
+  font-weight: 900;
+  font-size: xx-large;
+  color: red;
+}
+.main-title {
+  color: yellow;
+  background-color: black;
+}
+
+body{
+    background-color: bisque;
+
+}
+
+
+
+
+.badge1{
+    /* background-color: blue;
+    background-color: rgb(0, 0, 87);
+    background-color: #4b118a; */
+
+    background-color: #edffdc;
+    color: #1A7454;
+    padding: 4px 8px;
+    border: 1px solid #1A7454;
+    /* border-radius: 50%; Ellipse */
+    border-radius: 5px;
+    /* box-shadow: 20px -20px 20px 20px black ; */
+    /* box-shadow: 0px 0px 0px 4px rgba(255, 0, 0, 0.397); */
+
+
+}
+
+
+.button1{
+
+
+
+
+
+
+}
+
+.holder{
+    text-align: center;
+
+    width: 500px;
+    height: fit-content;
+    background-color: white;
+
+    border-radius: 30px;
+    box-shadow: 0px 0px 25px 0px rgba(0, 0, 0, 0.452) inset;
+    margin: 0 auto; /*  lazem nist balad bashid felan  */
+    padding: 20px;
+
+}
+
+
+
+
+.myimage{
+  width: 500px;
+
+  border-radius: 18px;
+}
+
